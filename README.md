@@ -1,2 +1,1 @@
-# kubernetes-replicator
-kubernetes-replicator Helm chart
+# KUBERNETES REPLICATOR INSTALLATION
