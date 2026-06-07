@@ -1,0 +1,13 @@
+apiVersion: v1
+entries:
+  kubernetes-replicator:
+  - apiVersion: v1
+    appVersion: 1.0.0
+    created: "2026-06-07T23:11:04.738394218Z"
+    description: Secret Management with OnePassword
+    digest: 3b608aebd9b07bbd165ac6e6973d8cb943ef8f92c331e2ea594e9161391ce01f
+    name: kubernetes-replicator
+    urls:
+    - https://expectedbehaviors.github.io/kubernetes-replicator/kubernetes-replicator-1.0.0.tgz
+    version: 1.0.0
+generated: "2026-06-07T23:11:04.736656839Z"
