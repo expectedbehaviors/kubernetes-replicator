@@ -1,0 +1,56 @@
+replicator:
+  grantClusterAdmin: true
+  podSecurityContext:
+    runAsGroup: 1337
+    runAsNonRoot: true
+    runAsUser: 1337
+    seccompProfile:
+      type: RuntimeDefault
+  securityContext:
+    allowPrivilegeEscalation: false
+    capabilities:
+      drop:
+        - ALL
+    readOnlyRootFilesystem: true
+    runAsGroup: 1337
+    runAsNonRoot: true
+    runAsUser: 1337
+    seccompProfile:
+      type: RuntimeDefault
+  serviceAccount:
+    privileges:
+      - apiGroups:
+          - ''
+          - apps
+          - extensions
+        resources:
+          - configmaps
+          - cronjobs
+          - deployments
+          - events
+          - ingresses
+          - jobs
+          - pods
+          - pods/attach
+          - pods/exec
+          - pods/log
+          - pods/portforward
+          - rolebindings
+          - roles
+          - secrets
+          - services
+      - apiGroups:
+          - batch
+        resources:
+          - configmaps
+          - cronjobs
+          - deployments
+          - events
+          - ingresses
+          - jobs
+          - pods
+          - pods/attach
+          - pods/exec
+          - pods/log
+          - pods/portforward
+          - services

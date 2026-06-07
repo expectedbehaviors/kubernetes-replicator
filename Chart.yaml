@@ -1,0 +1,9 @@
+apiVersion: v1
+description: Secret Management with OnePassword
+name: kubernetes-replicator
+version: v2.10.1
+dependencies:
+  - name: kubernetes-replicator
+    alias: replicator
+    version: v2.10.1
+    repository: https://helm.mittwald.de
